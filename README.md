@@ -17,6 +17,7 @@ Software Engineer with 4+ years of commercial experience in high-load Java backe
 - **[PowerAC](https://github.com/katze225/PowerAC)** — Local server-side anti-cheat engine focused on combat heuristics and machine learning telemetry inference.
 - **[JavaObfuscator](https://github.com/katze225/JavaObfuscator)** — Bytecode-level obfuscation utility tailored for Java applications and plugin ecosystems.
 - **[PowerAntiRelog](https://github.com/katze225/PowerAntiRelog)** — High-performance combat-tagging and player session protection system supporting Paper and Folia.
+- **[PowerClans](https://github.com/katze225/PowerClans)** — Scalable clan management system with role-based permissions, persistent data storage, and cross-module integration for Minecraft servers.
 
 ---
 
