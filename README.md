@@ -1,4 +1,4 @@
-# Oleksandr (katze225)
+# Oleksandr (core2k21)
 
 Software Engineer with 4+ years of commercial experience in high-load Java backend, game server architecture, and low-level networking.
 
@@ -14,16 +14,15 @@ Software Engineer with 4+ years of commercial experience in high-load Java backe
 
 ### Featured Open Source
 
-- **[PowerAC](https://github.com/katze225/PowerAC)** — Local server-side anti-cheat engine focused on combat heuristics and machine learning telemetry inference.
-- **[JavaObfuscator](https://github.com/katze225/JavaObfuscator)** — Bytecode-level obfuscation utility tailored for Java applications and plugin ecosystems.
-- **[PowerAntiRelog](https://github.com/katze225/PowerAntiRelog)** — High-performance combat-tagging and player session protection system supporting Paper and Folia.
-- **[PowerClans](https://github.com/katze225/PowerClans)** — Scalable clan management system with role-based permissions, persistent data storage, and cross-module integration for Minecraft servers.
+- **[PowerAC](https://github.com/core2k21/PowerAC)** — Local server-side anti-cheat engine focused on combat heuristics and machine learning telemetry inference.
+- **[JavaObfuscator](https://github.com/core2k21/JavaObfuscator)** — Bytecode-level obfuscation utility tailored for Java applications and plugin ecosystems.
+- **[PowerAntiRelog](https://github.com/core2k21/PowerAntiRelog)** — High-performance combat-tagging and player session protection system supporting Paper and Folia.
 
 ---
 
 ### Technical Stack
 
-- **Languages**: Java (Primary - Core, NMS, Netty, bytecode, Spring), C++ and Python (working knowledge)
+- **Languages**: Java (Core, NMS, Netty, bytecode), C++ (incl. ESP32 / Embedded), Rust, Python
 - **Frameworks & Tools**: Spring Boot, Spigot/Paper/Folia API, Gradle, Maven, Git
 - **Data & Infrastructure**: PostgreSQL, MySQL, Docker, Kubernetes (foundational)
 - **Networking & Systems**: TCP/UDP, raw sockets, packet-level telemetry, distributed state synchronization
